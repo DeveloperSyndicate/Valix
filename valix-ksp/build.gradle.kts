@@ -9,7 +9,7 @@ dependencies {
     implementation("com.squareup:kotlinpoet-ksp:2.4.0")
     
     testImplementation(kotlin("test"))
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("org.mockito.kotlin:mockito-kotlin:6.4.0")
 }
 
