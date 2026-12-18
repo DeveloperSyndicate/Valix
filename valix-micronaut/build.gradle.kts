@@ -11,7 +11,7 @@ dependencies {
     implementation(project(":valix-localization"))
 
     compileOnly("io.micronaut:micronaut-inject:4.10.37")
-    compileOnly("io.micronaut:micronaut-aop:4.10.37")
+    compileOnly("io.micronaut:micronaut-aop:4.10.38")
 
     testImplementation(kotlin("test"))
 }
