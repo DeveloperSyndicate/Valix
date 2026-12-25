@@ -6,7 +6,7 @@ dependencies {
     implementation(project(":valix-core"))
     implementation("com.google.devtools.ksp:symbol-processing-api:2.3.14")
     implementation("com.squareup:kotlinpoet:2.4.0")
-    implementation("com.squareup:kotlinpoet-ksp:2.4.0")
+    implementation("com.squareup:kotlinpoet-ksp:2.5.0")
     
     testImplementation(kotlin("test"))
     testImplementation("org.mockito:mockito-core:5.25.0")
